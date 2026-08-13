@@ -1,15 +1,6 @@
 <div align="center">
   
-<img src="https://github-readme-stats.vercel.app/api?username=bboonstra&show_icons=true&theme=radical&hide_rank=true" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=bboonstra&theme=radical&card_width=195&hide_total_contributions=true&hide_current_streak=true" alt="GitHub Streak" />
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bboonstra&theme=radical&card_width=500&layout=compact&langs_count=6" alt="Top Languages" />
-<br/>
-<img src="https://github-profile-trophy.vercel.app/?username=bboonstra&theme=radical&row=1&column=3&margin-w=84" alt="Trophies" />
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=bboonstra&theme=radical&layout=compact&api_domain=wakapi.dev&custom_title=Time%20Programming%20(Past%20Year)&langs_count=6" alt="Wakatime Stats" />
-<br/><br/>
-
+i code stuff
 <a href="https://bboonstra.dev/">
   <img src="https://img.shields.io/badge/-bboonstra.dev-44BAA2?style=for-the-badge" alt="Personal Website" /></a>
 <br/><br/>
